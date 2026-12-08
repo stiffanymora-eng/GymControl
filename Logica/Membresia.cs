@@ -59,6 +59,22 @@
             set { pagos = value; }
         }
 
+        private string nombreMiembro = string.Empty;
+        private string nombreTipo = string.Empty;
+
+        // Datos de apoyo para mostrar en la tabla
+        public string NombreMiembro
+        {
+            get { return nombreMiembro; }
+            set { nombreMiembro = value; }
+        }
+
+        public string NombreTipo
+        {
+            get { return nombreTipo; }
+            set { nombreTipo = value; }
+        }
+
         // ---------- Valores calculados (no se guardan en la base de datos) ----------
 
         // Días que faltan para el vencimiento (negativo si ya venció)
